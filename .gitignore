@@ -1,0 +1,4 @@
+build/
+*.jucer
+*.dSYM/
+.DS_Store
